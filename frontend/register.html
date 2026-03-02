@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sign Up - EduMaster</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        .primary-btn {
+            background-color: #1B263B;
+            color: white;
+            transition: all 0.3s ease;
+        }
+        .primary-btn:hover {
+            background-color: #415A77;
+            transform: translateY(-2px);
+        }
+
+        .signup-btn {
+            background-color: #415A77;
+            color: white;
+            transition: 0.3s ease;
+        }
+        .signup-btn:hover {
+            background-color: #1B263B;
+        }
+
+        .google-btn:hover {
+            background-color: #f8f9fa;
+            transform: translateY(-2px);
+            transition: 0.3s ease;
+        }
+
+        .link-hover:hover {
+            color: #1B263B !important;
+        }
+    </style>
+</head>
+
+<body style="background-color:#E0E1DD; display:flex; flex-direction:column; min-height:100vh;">
+
+<!-- ================= NAVBAR ================= -->
+<nav class="navbar navbar-expand-lg py-3 shadow-sm" style="background-color:#0D1B2A;">
+    <div class="container">
+
+        <a class="navbar-brand fw-bold fs-4 text-white" href="index.html">
+            EduMaster
+        </a>
+
+        <button class="navbar-toggler bg-light" type="button"
+                data-bs-toggle="collapse" data-bs-target="#navbarContent">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarContent">
+
+            <form class="d-flex mx-auto w-50">
+                <input class="form-control rounded-0 rounded-start"
+                      type="search"
+                      placeholder="Search for courses...">
+                <button class="btn text-white rounded-0 rounded-end px-4 primary-btn">
+                    Search
+                </button>
+            </form>
+
+            <div class="d-flex align-items-center">
+                <a href="login.html" class="text-white text-decoration-none me-3 link-hover">
+                    Login
+                </a>
+                <a href="register.html"
+                  class="btn signup-btn px-4">
+                    Sign Up
+                </a>
+            </div>
+
+        </div>
+    </div>
+</nav>
+
+
+<!-- ================= REGISTER SECTION ================= -->
+<section class="flex-grow-1 d-flex align-items-center py-5">
+    <div class="container">
+        <div class="row shadow rounded-4 overflow-hidden bg-white">
+
+            <!-- LEFT IMAGE -->
+            <div class="col-lg-6 d-none d-lg-block p-0">
+                <img src="./assets/login-pic.jpeg"
+                    class="img-fluid w-100 h-100"
+                    style="object-fit:cover;">
+            </div>
+
+            <!-- RIGHT FORM -->
+            <div class="col-lg-6 p-5">
+
+                <h2 class="fw-bold mb-4" style="color:#1B263B;">
+                    Create Your Account 🚀
+                </h2>
+
+                <p class="text-muted mb-4">
+                    Join EduMaster and start your learning journey today.
+                </p>
+
+                <form id="registerForm">
+
+                    <div class="mb-3">
+                        <label class="form-label fw-semibold">Full Name</label>
+                        <input type="text"
+                                name="name"
+                              class="form-control rounded-3"
+                              placeholder="Enter your full name"
+                              required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label fw-semibold">Email</label>
+                        <input type="email"
+                        name="email"
+                              class="form-control rounded-3"
+                              placeholder="Enter your email"
+                              required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label fw-semibold">Password</label>
+                        <input type="password"
+                            name="password"
+                              class="form-control rounded-3"
+                              placeholder="Create password"
+                              required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label fw-semibold">Confirm Password</label>
+                        <input type="password"
+                        name="confirmPassword"
+                              class="form-control rounded-3"
+                              placeholder="Confirm password"
+                              required>
+                    </div>
+
+                    <button type="submit"
+                            class="btn w-100 primary-btn rounded-3 py-2 mb-3">
+                        Sign Up
+                    </button>
+
+                </form>
+
+                <div class="text-center my-3">
+                    <span class="text-muted">OR</span>
+                </div>
+
+                <button class="btn btn-outline-dark w-100 rounded-3 py-2 mb-3 google-btn">
+                    <img src="https://cdn-icons-png.flaticon.com/512/300/300221.png"
+                        width="20" class="me-2">
+                    Continue with Google
+                </button>
+
+                <div class="text-center mt-3">
+                    <span class="text-muted">Already have an account?</span>
+                    <a href="login.html"
+                      class="fw-semibold text-decoration-none link-hover"
+                      style="color:#415A77;">
+                        Login
+                    </a>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+<footer class="text-white text-center py-3"
+        style="background-color:#0D1B2A;">
+    © 2026 EduMaster | Built by Jigisha Singh
+</footer>
+
+<script src="./js/register.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
